@@ -1,5 +1,6 @@
-Hello 👋,
-I'm Win. I'm learning skills and building practical tools in software development and data workflows.
+Hello 👋, I'm Win
+
+I'm learning skills and building practical tools in software development and data workflows.
 
 **Currently working with:**
 - Python & C++
